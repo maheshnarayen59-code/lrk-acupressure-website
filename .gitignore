@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+.asset-review.jpg
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
